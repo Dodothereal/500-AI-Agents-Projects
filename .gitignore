@@ -1,0 +1,17 @@
+# Secrets — never commit real API keys
+.env
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+demo.sqlite
+
+# Node
+node_modules/
+web/dist/
+
+# Local tooling / OS
+.claude/
+.DS_Store
